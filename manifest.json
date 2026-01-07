@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Universal AI Website Assistant",
+  "version": "1.0",
+  "description": "AI assistant that understands and guides users on any website using local LLM (Ollama)",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}
